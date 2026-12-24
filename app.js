@@ -35,7 +35,7 @@ function displayTab(){
 function switchTab(id){
  history.pushState(null,'','?subpage='+encodeURIComponent(id));
  displayTab();toggleNav(false);
- const menu=$('main .submenu');
+ const menu=$('.org-layout select')?.offsetWidth?$('.org-layout select'):$('main .submenu');
  if(menu && menu.getBoundingClientRect().top<0)menu.scrollIntoView();
 }
 for(const a of all('a[href]')){
@@ -94,3 +94,27 @@ for(const choice of materialChoices)choice.addEventListener('click',()=>{
   document.getElementById(item.getAttribute('aria-controls')).hidden=item!==choice;
  }
 });
+
+// На телефонах длинный список разделов оргкомитета заменяет поле выбора.
+const orgMenu=$('.org-layout .submenu');
+if(orgMenu){
+ const selector=document.createElement('select');
+ selector.setAttribute('aria-label','Раздел организационного комитета');
+ for(const link of tabs)selector.add(new Option(link.textContent.trim(),link.dataset.subpage));
+ orgMenu.before(selector);
+ const showCurrent=()=>{selector.value=tabs.find(link=>link.classList.contains('active')).dataset.subpage};
+ showCurrent();
+ selector.onchange=()=>switchTab(selector.value);
+ window.addEventListener('popstate',showCurrent);
+ orgMenu.addEventListener('click',showCurrent);
+}
+const memberSearch=$('#member-search');
+if(memberSearch){
+ const normalize=s=>s.toLowerCase().replaceAll('ё','е').trim();
+ const roster=all('.roster li');
+ memberSearch.oninput=()=>{
+  const query=normalize(memberSearch.value);
+  for(const li of roster)li.hidden=!normalize(li.querySelector('strong').textContent).includes(query);
+  $('#roster-empty').hidden=roster.some(li=>!li.hidden);
+ };
+}
