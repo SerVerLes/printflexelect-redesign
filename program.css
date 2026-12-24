@@ -1,0 +1,222 @@
+@font-face{font-family:Poppins;font-weight:700;font-style:normal;font-display:swap;src:url(assets/poppins-700.woff2) format("woff2")}
+@font-face{font-family:Roboto;font-weight:400;font-style:normal;font-display:swap;src:url(assets/roboto-400.woff2) format("woff2")}
+@font-face{font-family:Roboto;font-weight:500;font-style:normal;font-display:swap;src:url(assets/roboto-500.woff2) format("woff2")}
+@font-face{font-family:Roboto;font-weight:700;font-style:normal;font-display:swap;src:url(assets/roboto-700.woff2) format("woff2")}
+
+/* Типографика и сетка исходной программы ПГЭ, включая подписи к стендам */
+.program{--primary:#1e375c;--primary-light:#112240;--gray:#495670;--shadow:0 5px 15px rgba(10,25,47,.1);--border-radius:12px}
+.program .inner:has(.subpage:not(#invited_speakers,[hidden])){width:min(calc(100% - 40px),1460px)}
+.program main .subpage:not(#invited_speakers){padding:50px;border:1px solid rgba(10,25,47,.05);border-radius:var(--border-radius);box-shadow:var(--shadow);overflow:visible}
+.program .subpage:not(#invited_speakers),table{font:400 16px/1.6 Roboto,sans-serif;color:#172a45;overflow-wrap:normal}
+.program .subpage>h3{color:#0c2845;font:700 1.5rem/1.6 Poppins,sans-serif;letter-spacing:normal;text-align:center;margin:30px 0 20px;padding-bottom:10px}
+.program :is(td,th){border:0}
+.program :is(table,.poster-time) :is(b,strong){font-weight:700}
+.program :is(table,.poster-time) :is(sup,sub){font-size:smaller;line-height:0}
+.program .conference-table td.time-cellW{vertical-align:middle}
+.program .session-start{text-align:center}
+@media(max-width:768px){
+ .program main .subpage:not(#invited_speakers){padding:10px 20px}
+ .program .subpage:not(#invited_speakers){font-size:16px}
+}
+@media(max-width:576px){.program .subpage>h3{font-size:1.3rem}}
+.conference-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  background: white;
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.conference-table th {
+  background-color: var(--primary-light);
+  color: white;
+  padding: 15px;
+  text-align: left;
+}
+
+.table-responsive {
+  overflow-x: auto;
+  margin: 20px 0;
+}
+
+.conference-table ul {
+  margin: 10px 0;
+  padding-left: 20px;
+}
+
+.conference-table li {
+  margin-bottom: 8px;
+}
+
+.conference-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid rgba(10, 25, 47, 0.1);
+  vertical-align: top;
+}
+
+.conference-table tr:last-child td {
+  border-bottom: none;
+}
+
+.conference-table tr:hover {
+  background-color: rgba(100, 255, 218, 0.05);
+}
+
+.time-cell {
+  width: 20%;
+  font-weight: 600;
+  text-align: center;
+  color: var(--primary);
+  background-color: rgba(249, 249, 249, 0.01);
+}
+
+.time-cellW {
+  width: 20%;
+  font-weight: 600;
+  text-align: center;
+  color: var(--primary);
+  background-color: rgba(223, 206, 255, 0.65);
+}
+
+.time-cellB {
+  width: 20%;
+  font-weight: 600;
+  text-align: center;
+  color: var(--primary);
+  background-color: rgba(207, 255, 255, 0.52);
+}
+
+.highlight-cell {
+  background-color: rgba(230, 255, 179, 0.27);
+}
+
+.wow-cell {
+  background-color: rgba(244, 218, 119, 0.18);
+  text-align: center
+}
+
+.wow-cellT {
+  background-color: rgba(244, 218, 119, 0.18);
+  text-align: center
+}
+
+.break-cell {
+  background-color: rgba(244, 169, 146, 0.18);
+  font-weight: 600;
+  text-align: center;
+}
+
+.section-header {
+  background-color: rgba(30, 55, 92, 0.1);
+  padding: 15px;
+  text-align: center;
+  font-style: italic;
+}
+
+.section-header strong {
+  color: var(--primary);
+}
+
+@media (max-width: 768px) {
+  .conference-table {
+    font-size: 14px;
+  }
+
+  .time-cell {
+    width: 30%;
+  }
+}
+.poster-header {
+  background-color: rgba(230, 255, 179, 0.27);
+  padding: 15px;
+  text-align: center;
+  font-style: italic;
+}
+
+.section-header strong {
+  color: var(--primary);
+}
+
+.poster-date {
+  text-align: center;
+  font-weight: 500;
+  color: var(--gray);
+  margin-bottom: 5px;
+}
+
+
+.poster-time {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.poster-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  background: white;
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.poster-table td {
+  padding: 15px;
+  border-bottom: 1px solid rgba(10, 25, 47, 0.1);
+  vertical-align: top;
+}
+
+.poster-table tr:last-child td {
+  border-bottom: none;
+}
+
+.poster-table tr:hover {
+  background-color: rgba(100, 255, 218, 0.05);
+}
+
+.poster-number {
+  width: 10%;
+  font-weight: 600;
+  color: var(--primary);
+  background-color: rgba(30, 55, 92, 0.05);
+  text-align: center;
+}
+
+.poster-content {
+  width: 90%;
+}
+
+.poster-content strong {
+  color: var(--primary);
+}
+
+.poster-content em {
+  color: var(--gray);
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .poster-table {
+    font-size: 14px;
+  }
+
+  .poster-number {
+    width: 15%;
+  }
+
+  .poster-content {
+    width: 85%;
+  }
+}
+
+@media (max-width: 576px) {
+  .poster-number {
+    width: 20%;
+  }
+
+  .poster-content {
+    width: 80%;
+  }
+}

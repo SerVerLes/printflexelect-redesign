@@ -50,8 +50,12 @@ for(const a of all('a[href]')){
 window.addEventListener('popstate',displayTab);
 displayTab();
 for(const el of all('.click-to-copy[data-copy]')){
- el.tabIndex=0;el.setAttribute('role','button');el.title='Скопировать';
- el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();el.click()}};
+ el.title='Скопировать';
+ if(el.tagName!=='BUTTON'){
+  el.tabIndex=0;
+  el.setAttribute('role','button');
+  el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();el.click()}};
+ }
  el.onclick=async()=>{
   try{await navigator.clipboard.writeText(el.dataset.copy);el.classList.add('copied');setTimeout(()=>el.classList.remove('copied'),1700)}
   catch{window.prompt('Скопируйте контакт',el.dataset.copy)}
@@ -82,3 +86,11 @@ for(const img of all('img[data-original]')){
  source.onload=()=>{img.referrerPolicy='no-referrer';img.src=source.src};
  source.src=img.dataset.original;
 }
+
+const materialChoices=all('.material-switch button');
+for(const choice of materialChoices)choice.addEventListener('click',()=>{
+ for(const item of materialChoices){
+  item.setAttribute('aria-pressed',String(item===choice));
+  document.getElementById(item.getAttribute('aria-controls')).hidden=item!==choice;
+ }
+});
