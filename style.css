@@ -163,7 +163,7 @@ iframe{max-width:100%;border:none}
 footer{background:var(--navy);color:#fff;font-size:15px}
 .footer-container{padding:42px 0 26px}
 .footer-sponsors-grid{justify-content:space-between;gap:22px;padding-bottom:32px;border-bottom:1px solid #ffffff30}
-.sponsor-item img{width:148px;max-height:78px;object-fit:contain}
+.sponsor-item img{filter:brightness(0) invert(1);width:148px;max-height:78px;object-fit:contain}
 .footer-grid{display:grid;grid-template-columns:1fr 1fr 1.65fr;gap:34px;padding:36px 0 22px}
 .footer-section a,.contact-item{margin-bottom:12px}
 .footer-section>a{display:block}
