@@ -274,3 +274,297 @@ td,th{padding:8px}
 .material-card{flex-wrap:wrap}
 .material-info{min-width:65%}
 }
+
+/* Программа. Палитра и сетка исходных таблиц ПГЭ */
+.program{--primary:#1E375C;--primary-light:#112240;--gray:#495670;--shadow:0 5px 15px rgba(10,25,47,.1);--border-radius:12px}
+.program table{font-size:16px;color:var(--primary);line-height:1.6}
+.program :is(th,td){border:0}
+.program :is(.section-header,.talk-number,.talk-duration,.poster-time,.poster-date){color:inherit;font-size:inherit;font-weight:inherit}
+.program :is(.break-cell,.wow-cell){width:auto}
+.conference-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  background: white;
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.conference-table th {
+  background-color: var(--primary-light);
+  color: white;
+  padding: 15px;
+  text-align: left;
+}
+
+.table-responsive {
+  overflow-x: auto;
+  margin: 20px 0;
+}
+
+.conference-table ul {
+  margin: 10px 0;
+  padding-left: 20px;
+}
+
+.conference-table li {
+  margin-bottom: 8px;
+}
+
+.conference-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid rgba(10, 25, 47, 0.1);
+  vertical-align: top;
+}
+
+.conference-table tr:last-child td {
+  border-bottom: none;
+}
+
+.conference-table tr:hover {
+  background-color: rgba(100, 255, 218, 0.05);
+}
+
+.time-cell {
+  width: 20%;
+  font-weight: 600;
+  text-align: center;
+  color: var(--primary);
+  background-color: rgba(249, 249, 249, 0.01);
+}
+
+.time-cellW {
+  width: 20%;
+  font-weight: 600;
+  text-align: center;
+  color: var(--primary);
+  background-color: rgba(223, 206, 255, 0.65);
+}
+
+.time-cellB {
+  width: 20%;
+  font-weight: 600;
+  text-align: center;
+  color: var(--primary);
+  background-color: rgba(207, 255, 255, 0.52);
+}
+
+.highlight-cell {
+  background-color: rgba(230, 255, 179, 0.27);
+}
+
+.wow-cell {
+  background-color: rgba(244, 218, 119, 0.18);
+  text-align: center
+}
+
+.wow-cellT {
+  background-color: rgba(244, 218, 119, 0.18);
+  text-align: center
+}
+
+.break-cell {
+  background-color: rgba(244, 169, 146, 0.18);
+  font-weight: 600;
+  text-align: center;
+}
+
+.section-header {
+  background-color: rgba(30, 55, 92, 0.1);
+  padding: 15px;
+  text-align: center;
+  font-style: italic;
+}
+
+.section-header strong {
+  color: var(--primary);
+}
+
+@media (max-width: 768px) {
+  .conference-table {
+    font-size: 14px;
+  }
+  
+  .time-cell {
+    width: 30%;
+  }
+}
+.poster-header {
+  background-color: rgba(230, 255, 179, 0.27);
+  padding: 15px;
+  text-align: center;
+  font-style: italic;
+}
+
+.section-header strong {
+  color: var(--primary);
+}
+
+.poster-date {
+  text-align: center;
+  font-weight: 500;
+  color: var(--gray);
+  margin-bottom: 5px;
+}
+
+
+.poster-time {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.poster-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  background: white;
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.poster-table td {
+  padding: 15px;
+  border-bottom: 1px solid rgba(10, 25, 47, 0.1);
+  vertical-align: top;
+}
+
+.poster-table tr:last-child td {
+  border-bottom: none;
+}
+
+.poster-table tr:hover {
+  background-color: rgba(100, 255, 218, 0.05);
+}
+
+.poster-number {
+  width: 10%;
+  font-weight: 600;
+  color: var(--primary);
+  background-color: rgba(30, 55, 92, 0.05);
+  text-align: center;
+}
+
+.poster-content {
+  width: 90%;
+}
+
+.poster-content strong {
+  color: var(--primary);
+}
+
+.poster-content em {
+  color: var(--gray);
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .poster-table {
+    font-size: 14px;
+  }
+  
+  .poster-number {
+    width: 15%;
+  }
+  
+  .poster-content {
+    width: 85%;
+  }
+}
+
+@media (max-width: 576px) {
+  .poster-number {
+    width: 20%;
+  }
+  
+  .poster-content {
+    width: 80%;
+  }
+}
+.program .speaker-card{display:flex;flex-direction:column;font-size:16px;line-height:1.55}
+.speaker-info{display:flex;flex:1;flex-direction:column;align-items:stretch}
+.program .speaker-name{font-size:20px;letter-spacing:-.02em;line-height:1.3}
+.speaker-org{font-size:15px;margin-bottom:18px}
+.speaker-card .talk-title{margin-top:auto}
+.talk-title strong{color:var(--teal)}
+.day-header span{color:var(--mint);font-size:16px}
+.day-header h3{font-size:19px;color:white;margin:7px 0 0;line-height:1.35}
+.day-content li:first-child{margin-top:0}
+.reading{margin-top:60px}
+.shelf,.members{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.shelf{grid-template-columns:repeat(4,minmax(0,1fr))}
+.shelf a{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:12px;background:white;color:var(--navy);border:1px solid var(--line);padding:23px;text-decoration:none;font-size:19px;line-height:1.35;font-weight:800;border-radius:18px}
+.shelf i{color:var(--teal);margin-bottom:15px;font-size:24px}
+.shelf a:after{content:'↗';position:absolute;right:24px;color:var(--teal)}
+.shelf small{font-size:14px;font-weight:500;margin-top:auto}
+.shelf a:first-child,.shelf a:hover{background:var(--navy);color:white}
+.shelf a:is(:first-child,:hover) :is(i,small),.shelf a:is(:first-child,:hover):after{color:var(--mint)}
+.shelf a:first-child:hover{background:var(--teal)}
+main [data-staff]{max-width:none!important;background:transparent!important;padding:0!important;border:0!important}
+.chair{padding:clamp(22px,4vw,46px);border-radius:18px;background:var(--navy);color:white;margin-bottom:36px}
+.chair h3{color:var(--mint);font-size:16px;margin:0 0 20px}
+.chair strong{font-size:clamp(22px,3vw,32px);display:block;line-height:1.3;margin-bottom:8px}
+.members>div{border:1px solid var(--line);padding:24px;border-radius:16px;background:white}
+.members strong{display:block;font-size:18px;margin-bottom:6px;line-height:1.4}
+.members span{color:var(--muted);font-size:15px}
+#orgi h3{text-align:left}
+#orgi .member-card{display:grid;grid-template-columns:35% 1fr;align-items:center;gap:16px;text-align:left}
+#orgi .member-img{height:124px}
+#orgi .member-img img{max-width:100%;max-height:120px}
+#orgi p{margin:0;font-weight:700;color:var(--navy)}
+.archive .archive-year{display:flex;align-items:center;gap:20px;line-height:1.35;padding-block:30px}
+.archive .year-badge{font-size:clamp(29px,4vw,48px);letter-spacing:-.04em}
+.archive .material-card{flex-wrap:wrap;gap:14px}
+.archive .material-info{flex:1 1 185px}
+.archive .material-icon{color:var(--teal)}
+.archive .material-info h4{margin:0}
+.archive .download-btn{padding:9px 14px;border-radius:24px;background:#def7ef;text-decoration:none;font-weight:800;font-size:14px}
+.archive .news-card{background:var(--bg);border:0;padding:20px}
+.archive .news-card a{text-decoration:none}
+.archive .news-card:hover{background:#e2f6f1}
+.archive .news-content h4{font-size:18px;line-height:1.4}
+.archive .news-content p{font-size:15px}
+.downloads small{display:block;font-size:14px}
+.downloads strong{font-size:19px}
+.sample{font-weight:800;padding:10px}
+@media(max-width:1050px){.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}#orgi .member-card{grid-template-columns:1fr;text-align:center}}
+@media(max-width:700px){.shelf,.members{grid-template-columns:1fr}.shelf a{padding:18px 38px 18px 53px;gap:4px;font-size:17px}.shelf i{position:absolute;left:16px;font-size:20px}.shelf a:after{right:14px}.archive .archive-year{flex-direction:column;align-items:start;gap:5px}.program table{font-size:14px}.program .conference-table td,.program .poster-table td{padding:10px 7px}.program .conference-table td:first-child{min-width:77px}.program .poster-table td:first-child{min-width:58px}}
+
+/* Конструктор тезисов */
+.workspace{display:grid;grid-template-columns:minmax(0,43fr) minmax(0,57fr);gap:28px;align-items:start;margin-top:32px}
+.workspace section,#preview{background:white;border:1px solid var(--line);border-radius:18px;padding:clamp(16px,2vw,30px);margin-bottom:20px}
+.workspace h2{font-size:23px}
+.workspace h3{margin-top:22px;font-size:18px}
+.workspace textarea{display:block;width:100%;font:500 15px/1.5 Manrope,Arial,sans-serif;color:var(--ink);resize:vertical;border:1px solid #b1c2d5;border-radius:10px;padding:12px;margin:6px 0}
+.workspace .guide,#status{font-size:14px;font-weight:500;color:var(--muted);margin:10px 0 16px}
+#status{color:var(--teal);font-weight:700}
+#preview{position:sticky;top:12px}
+#paper{border:1px solid #d3ddeb;max-height:60vh;overflow:auto;padding:9% 9% 10% 13%;font:normal clamp(13px,1.08vw,16px)/1.16 "Times New Roman",serif;color:#16121b;overflow-wrap:anywhere}
+#paper p{margin:0;text-align:center;white-space:pre-wrap}
+#paper .title{font-size:1.16667em}
+#paper .gap{margin-bottom:1em}
+#paper .body{text-align:justify;text-indent:1.25em}
+#paper .ref{text-align:left}
+#paper img{max-height:44vh;margin:auto}
+#paper td{padding:3px;font:inherit;border:1px solid currentColor}
+#paper table{font:inherit;margin:0 0 10px;table-layout:fixed}
+.previewbar,.blockbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px}
+.previewbar h2{margin:0}
+.previewbar button{font-size:14px;padding:10px 16px}
+#builder button[type=button]{background:#e5f6f2;color:var(--teal);padding:7px 12px;border-radius:9px;border:none;font-size:14px;font-weight:800}
+#builder button[type=button]:hover{background:#d1eee8}
+.blockbar{margin-bottom:10px;justify-content:flex-start}
+.blockbar strong{margin-right:auto}
+.block{border-top:1px solid var(--line);padding:18px 0 0;margin-top:15px}
+.mobile-view{display:none}
+@media(max-width:910px){.workspace{grid-template-columns:minmax(0,1fr);gap:6px}.mobile-view{display:inline}#preview{position:static}#paper{padding:6%;font-size:14px}.workspace{margin-top:18px}#builder .blockbar button[type=button]{padding:6px 10px}}
+@supports(grid-template-rows:subgrid){
+ .day-card{display:grid;grid-template-rows:subgrid;grid-row:span 2;row-gap:0}
+}
+.program table{font-family:Roboto,Arial,sans-serif;color:#172a45}
+.program .poster-number,.program .time-cellW,.program .time-cellB,.program .time-cell{color:var(--primary)}
+.program .poster-date{color:var(--gray);font-weight:500}
+.program .break-cell:first-child,.program .wow-cell{width:20%}
+.program .conference-table td.section-header{padding:15px}
+@media(min-width:701px) and (max-width:768px){.program table{font-size:14px}}

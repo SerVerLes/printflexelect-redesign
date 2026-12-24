@@ -71,7 +71,7 @@ if(find){
    if(!rows.length)continue;
    const box=document.createElement('div');box.className='results-card';results.append(box);
    const button=document.createElement('button');button.textContent=tab.textContent.trim()+' →';button.className='textlink';button.onclick=()=>switchTab(tab.dataset.subpage);box.append(button);
-   const grid=document.createElement(rows[0].row.tagName==='TR'?'table':'div');grid.className=grid.tagName==='TABLE'?'':'speakers-grid';box.append(grid);
+   const grid=document.createElement(rows[0].row.tagName==='TR'?'table':'div');grid.className=grid.tagName==='TABLE'?rows[0].row.closest('table').className:'speakers-grid';box.append(grid);
    for(const {row} of rows)grid.append(row.cloneNode(true));
   }
  };

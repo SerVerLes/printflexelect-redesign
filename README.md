@@ -6,6 +6,8 @@
 
 ## Страницы и материалы
 
+- [Конструктор тезисов](https://serverles.github.io/printflexelect-redesign/thesis.html) формирует редактируемый DOCX в браузере. Логика экспорта находится в thesis.js. Для работы без сайта доступен [пустой шаблон](assets/thesis.docx). Объём до трёх страниц проверяют в Word после скачивания.
+- [Шаблон презентации](assets/presentation.pptx) на шесть слайдов и [его PDF](assets/presentation.pdf).
 - [Программа](https://serverles.github.io/printflexelect-redesign/program.html) с поиском по расписанию, докладчикам и стендовой сессии.
 - [Приглашённые докладчики](https://serverles.github.io/printflexelect-redesign/program.html?subpage=invited_speakers) с фотографиями и темами выступлений.
 - [Оформление материалов](https://serverles.github.io/printflexelect-redesign/participants.html?subpage=poster) с редактируемыми примерами постеров A0 и A1. Это дополнительные шаблоны, которые не проходили утверждение в оргкомитете.
@@ -26,6 +28,6 @@ GitHub Pages публикует корень ветки main. Для локал�
 
 ## Источники и права
 
-Материалы, логотип, иконка сайта и фотографии взяты с [сайта конференции](https://printflexelect.ru/). Права принадлежат правообладателям. Четыре одинаковых силуэта взяты из исходных карточек. На случай недоступности внешних файлов используются резервный [портрет А. А. Липовки на сайте ТПУ](https://portal.tpu.ru/SHARED/a/AAL26/Tab), [эмблема МФТИ](https://uniplusglobal.com/university/615/) и фото из [первой версии проекта](https://github.com/SerVerLes/printflexelect). Из неё также адаптированы формы и макеты постеров.
+Материалы, логотип, иконка сайта и фотографии взяты с [сайта конференции](https://printflexelect.ru/). Права принадлежат правообладателям. Четыре одинаковых силуэта взяты из исходных карточек. На случай недоступности внешних файлов используются резервный [портрет А. А. Липовки на сайте ТПУ](https://portal.tpu.ru/SHARED/a/AAL26/Tab), [эмблема МФТИ](https://uniplusglobal.com/university/615/) и фото из [первой версии проекта](https://github.com/SerVerLes/printflexelect). Из неё также адаптированы формы.
 
 [Manrope](assets/OFL.txt) · [Font Awesome Free 6.4.0](assets/LICENSE.txt) · [fflate](assets/fflate-LICENSE.txt)
