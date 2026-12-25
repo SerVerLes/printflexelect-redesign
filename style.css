@@ -21,40 +21,40 @@ a,button,summary{transition:color .18s,background .18s,border-color .18s}
 .wrap,.main-content,.footer-container{width:min(90%,1280px);margin:auto}
 /* Общая шапка */
 :root{--purple:#7d329d;--lilac:#f4ecfa}
-header{background:white;position:relative;z-index:4;box-shadow:0 2px 10px #122a4b0e}
+header{background:var(--navy);color:white;position:relative;z-index:4;box-shadow:0 2px 10px #122a4b0e}
 .top{min-height:104px;gap:22px;justify-content:space-between}
 .brand{gap:14px;font-size:clamp(19px,1.6vw,23px);line-height:1.17;letter-spacing:-.04em;font-weight:800;flex-shrink:0}
-.brand,.brand:hover{color:var(--navy)}
-.brand img{width:74px}
-.brand b{color:var(--purple);margin-left:4px}
+.brand,.brand:hover{color:white}
+.brand img{width:74px;filter:brightness(1.3)}
+.brand b{color:var(--mint);margin-left:4px}
 .institutes{flex:1;justify-content:space-evenly;gap:18px;max-width:665px;min-width:0}
 .institutes div{min-width:0}
-.institutes img{width:auto;height:auto;object-fit:contain;max-height:48px}
+.institutes img{filter:brightness(0) invert(1);width:auto;height:auto;object-fit:contain;max-height:48px}
 .institutes .ncmu-logo{max-width:188px}
 .institutes .mipt-logo{max-width:133px}
 .institutes a{display:block}
-.account,#hamb{font-weight:750;background:var(--lilac);color:var(--purple);border-radius:12px}
+.account,#hamb{font-weight:750;border:1px solid #ffffff50;color:white;border-radius:12px}
 .account{padding:12px 19px;font-size:14px;gap:10px;flex:none}
-.account i{font-size:18px}
-.account:hover,#hamb:hover{background:#e9d8f5;color:#5f2878}
+.account i{font-size:18px;color:var(--mint)}
+.account:hover,#hamb:hover{color:var(--mint);border-color:var(--mint)}
 #hamb{display:none}
-.bar{background:var(--navy)}
+.bar{background:white}
 nav{justify-content:space-between;gap:8px;font-size:clamp(13px,.98vw,15px);font-weight:700}
-nav a,nav summary{min-height:58px;gap:7px;white-space:nowrap;list-style:none;color:white}
+nav a,nav summary{min-height:58px;gap:7px;white-space:nowrap;list-style:none;color:var(--ink)}
 summary::-webkit-details-marker{display:none}
-nav i{color:#becfe5}
+nav i{color:#496485}
 nav .fa-angle-down{font-size:11px;transition:transform .2s}
 nav details[open] .fa-angle-down{transform:rotate(180deg)}
-nav a:hover,nav summary:hover,nav .current,nav [open] summary,nav .current i,nav [open] summary i,nav a:hover i,nav summary:hover i{color:var(--mint)}
-nav>a.current:not(.press),nav summary.current{box-shadow:inset 0 -3px var(--mint)}
-nav .press{background:#d6fbf3;color:#0c4d51;min-height:36px;padding:0 14px;border-radius:9px}
+nav a:hover,nav summary:hover,nav .current,nav [open] summary,nav .current i,nav [open] summary i,nav a:hover i,nav summary:hover i{color:var(--teal)}
+nav>a.current:not(.press),nav summary.current{box-shadow:inset 0 -3px #23cba9}
+nav .press{background:#ddf9f2;color:var(--teal);min-height:36px;padding:0 14px;border-radius:9px}
 nav .press i,nav .press:hover i{color:inherit}
-nav .press:hover,nav .press.current{background:var(--mint);color:#0f3440}
+nav .press:hover,nav .press.current{background:#b3f8e6;color:var(--teal)}
 nav details{position:relative}
 nav details>div{position:absolute;left:-16px;top:calc(100% - 1px);background:white;box-shadow:0 12px 40px #102a4b24;border-radius:0 0 16px 16px;padding:10px;max-height:70dvh;overflow:auto;min-width:282px}
 nav details a{padding:7px 12px;border-radius:8px;min-height:40px;color:var(--ink)}
-nav details a i,nav details a:hover i{width:18px;text-align:center;color:var(--purple)}
-nav details a:hover,nav details a[aria-current]{background:var(--lilac);color:var(--purple)}
+nav details a i,nav details a:hover i{width:18px;text-align:center;color:#496485}
+nav details a:hover,nav details a[aria-current]{background:#eef8fa;color:var(--teal)}
 @media(max-width:1280px){
  nav{font-size:12px;gap:6px}
  nav a,nav summary{gap:5px}
@@ -75,14 +75,14 @@ nav details a:hover,nav details a[aria-current]{background:var(--lilac);color:va
  nav>a.current:not(.press),nav summary.current{box-shadow:none}
  nav :is(a,summary)>i:first-child{width:22px;text-align:center}
  nav .fa-angle-down{margin-left:auto;padding-right:5px}
- nav details>div{position:static;box-shadow:none;max-height:none;background:white;min-width:0;border-radius:10px}
+ nav details>div{position:static;box-shadow:none;max-height:none;background:var(--bg);min-width:0;border-radius:10px}
  nav details a{font-size:14px;min-height:43px}
  nav .press{margin-top:10px;justify-content:center;min-height:44px}
 }
 @media(max-width:960px){
  .top{flex-wrap:wrap;gap:0 14px;padding-top:15px}
  .account{margin-left:auto}
- .institutes{order:4;flex:1 0 100%;border-top:1px solid #e7ebf2;margin-top:14px;padding:12px 0;gap:6%;justify-content:center;max-width:none}
+ .institutes{order:4;flex:1 0 100%;border-top:1px solid #ffffff30;margin-top:14px;padding:12px 0;gap:6%;justify-content:center;max-width:none}
  .institutes img{max-height:32px}
  .institutes .ncmu-logo{max-width:140px}
  .institutes .mipt-logo{max-width:98px}
@@ -160,7 +160,7 @@ header a,.hero a,footer a,.btn,.resources a,.submenu a,.news-card a,.program-dow
 .content-card,main .subpage:not(#invited_speakers,#participant,#account,#orgi,#accommodation){padding:clamp(22px,3.8vw,56px);margin-bottom:22px}
 .content-card h2,.subpage h2{font-size:24px}
 
-.committee .content-card p{padding:16px 0;border-bottom:1px solid var(--line);margin:0}
+ .committee .content-card:not(.committee-roster) p{padding:16px 0;border-bottom:1px solid var(--line);margin:0}
 .privacy .content-card,.participants .subpage,.orgcommittee .subpage:not(#orgi),.registration #fee,.registration #travel,.committee .content-card{max-width:1030px;margin-inline:auto}
 .privacy .section+.section{margin-top:42px}
 .calendar,.speakers-grid,.sponsors-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -304,18 +304,9 @@ td,th{padding:8px}
 .day-header span{color:var(--mint);font-size:16px}
 .day-header h3{font-size:19px;color:white;margin:7px 0 0;line-height:1.35}
 .day-content li:first-child{margin-top:0}
-.members{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-main [data-staff]{max-width:none!important;background:transparent!important;padding:0!important;border:0!important}
-.chair{padding:clamp(22px,4vw,46px);border-radius:18px;background:var(--navy);color:white;margin-bottom:36px}
-.chair h3{color:var(--mint);font-size:16px;margin:0 0 20px}
-.chair strong{font-size:clamp(22px,3vw,32px);display:block;line-height:1.3;margin-bottom:8px}
-.members>div{border:1px solid var(--line);padding:24px;border-radius:16px;background:white}
-.members strong{display:block;font-size:18px;margin-bottom:6px;line-height:1.4}
-.members span{color:var(--muted);font-size:15px}
 .downloads small{display:block;font-size:14px}
 .downloads strong{font-size:19px}
 .sample{font-weight:800;padding:10px}
-@media(max-width:700px){.members{grid-template-columns:1fr}}
 
 /* Конструктор тезисов */
 .workspace{display:grid;grid-template-columns:minmax(0,43fr) minmax(0,57fr);gap:28px;align-items:start;margin-top:32px}
@@ -476,7 +467,7 @@ main .subpage:is(#year2026,#year2025){padding:0;background:transparent;border:0;
 .edition-date,.past-links{display:flex;align-items:center;flex-wrap:wrap;gap:10px 24px;color:var(--muted);font-size:15px;font-weight:600}
 .edition-date i{margin-right:6px}
 .edition-led h3{font-size:17px;margin:30px 0 11px}
-.edition-led ul,.org-layout ul[role=list]{margin:0;padding:0;list-style:none}
+.edition-led ul,.org-layout ul[role=list],.committee-roster .roster{margin:0;padding:0;list-style:none}
 .edition-led li{margin:0;border-top:1px solid var(--line)}
 .edition-led li a,.report{color:var(--navy);display:flex;align-items:center;justify-content:space-between;gap:16px;font-weight:750;line-height:1.45;text-decoration:none;padding:15px 0}
 .edition-led small,.report small{font-weight:500;color:var(--muted);font-size:14px;margin-top:4px}
@@ -502,6 +493,7 @@ main .subpage:is(#year2026,#year2025){padding:0;background:transparent;border:0;
 .org-layout .submenu a:nth-child(4):after{content:"";position:absolute;left:8px;right:8px;top:-10px;height:1px;background:var(--line)}
 .org-layout select{display:none}
 .org-layout .subpage{min-width:0;width:100%}
+main .org-layout .subpage:not([hidden]){grid-column:2}
 main .org-layout :is(#orgi,#contacts){max-width:none;overflow:visible;background:transparent;padding:0;margin:0;border:0}
 .org-layout .address-book{grid-template-columns:1fr}
 .org-layout .address-book section{padding:clamp(24px,2.8vw,40px)}
@@ -544,6 +536,7 @@ main .org-layout :is(#orgi,#contacts){max-width:none;overflow:visible;background
 }
 @media(max-width:940px){
  .org-layout{grid-template-columns:minmax(0,1fr);gap:22px}
+ main .org-layout .subpage:not([hidden]){grid-column:1}
  .org-layout .submenu{position:static;flex-direction:row;flex-wrap:wrap;margin-bottom:0}
  .org-layout .submenu a:nth-child(4){margin-top:0}
  .org-layout .submenu a:nth-child(4):after{display:none}
@@ -607,10 +600,10 @@ main .org-layout :is(#orgi,#contacts){max-width:none;overflow:visible;background
 }
 
 .home .news-card:first-child .news-img img{object-position:50% 23%}
-.org-layout .subpage#orgcom{padding:clamp(22px,2.4vw,34px)}
+.org-layout .subpage#orgcom,.committee .committee-roster{padding:clamp(22px,2.4vw,34px)}
 @media(min-width:941px) and (max-width:1160px){
  .edition-led .edition-date{flex-direction:column;align-items:start;justify-content:center;padding:20px 32px;gap:14px}
 }
 @media(max-width:700px){
- .org-layout .subpage#orgcom{padding:20px}
+ .org-layout .subpage#orgcom,.committee .committee-roster{padding:20px}
 }

@@ -35,7 +35,8 @@ function displayTab(){
 function switchTab(id){
  history.pushState(null,'','?subpage='+encodeURIComponent(id));
  displayTab();toggleNav(false);
- const menu=$('.org-layout select')?.offsetWidth?$('.org-layout select'):$('main .submenu');
+ const sectionPicker=$('[data-section-picker] select');
+ const menu=sectionPicker?.offsetWidth?sectionPicker:$('main .submenu');
  if(menu && menu.getBoundingClientRect().top<0)menu.scrollIntoView();
 }
 for(const a of all('a[href]')){
@@ -95,11 +96,11 @@ for(const choice of materialChoices)choice.addEventListener('click',()=>{
  }
 });
 
-// На телефонах длинный список разделов оргкомитета заменяет поле выбора.
+// На узких экранах боковое меню заменяется списком разделов.
 const orgMenu=$('.org-layout .submenu');
 if(orgMenu){
  const selector=document.createElement('select');
- selector.setAttribute('aria-label','Раздел организационного комитета');
+ selector.setAttribute('aria-label',orgMenu.parentElement.dataset.sectionPicker);
  for(const link of tabs)selector.add(new Option(link.textContent.trim(),link.dataset.subpage));
  orgMenu.before(selector);
  const showCurrent=()=>{selector.value=tabs.find(link=>link.classList.contains('active')).dataset.subpage};
